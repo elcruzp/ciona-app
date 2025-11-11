@@ -1,0 +1,1 @@
+import { IsOptional, IsString } from 'class-validator'; export class CreateLineDto{ @IsString() code!:string; @IsString() name!:string; @IsOptional() @IsString() color?:string; @IsOptional() @IsString() operator?:string; @IsOptional() @IsString() notes?:string; }

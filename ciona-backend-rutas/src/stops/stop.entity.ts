@@ -1,0 +1,1 @@
+export interface Stop{ id:string; code:string; name:string; lat:number; lng:number; neighborhood?:string; }

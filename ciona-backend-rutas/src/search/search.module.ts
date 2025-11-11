@@ -1,0 +1,1 @@
+import { Module } from '@nestjs/common'; import { SearchController } from './search.controller'; import { LinesModule } from '../lines/lines.module'; import { StopsModule } from '../stops/stops.module'; @Module({ imports:[LinesModule, StopsModule], controllers:[SearchController] }) export class SearchModule{}

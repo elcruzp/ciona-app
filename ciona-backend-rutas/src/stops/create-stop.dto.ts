@@ -1,0 +1,1 @@
+import { IsNumber, IsOptional, IsString } from 'class-validator'; export class CreateStopDto{ @IsString() code!:string; @IsString() name!:string; @IsNumber() lat!:number; @IsNumber() lng!:number; @IsOptional() @IsString() neighborhood?:string; }

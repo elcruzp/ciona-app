@@ -1,0 +1,1 @@
+export interface Line{ id:string; code:string; name:string; color?:string; operator?:string; notes?:string; }

@@ -1,0 +1,1 @@
+import { IsArray, IsIn, IsNumber, IsOptional, IsString } from 'class-validator'; export class CreateRouteDto{ @IsString() lineId!:string; @IsIn(['ida','vuelta']) direction!:'ida'|'vuelta'; @IsArray() stopIds!:string[]; @IsOptional() @IsNumber() lengthKm?:number; @IsOptional() @IsNumber() approxDurationMin?:number; @IsOptional() @IsString() notes?:string; }

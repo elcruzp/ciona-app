@@ -1,0 +1,1 @@
+import { IsIn, IsNumber, IsString } from 'class-validator'; export class CreateScheduleDto{ @IsString() lineId!:string; @IsIn(['L-V','S','D-F']) weekday!:'L-V'|'S'|'D-F'; @IsString() firstTime!:string; @IsString() lastTime!:string; @IsNumber() frequencyMin!:number; }

@@ -1,0 +1,1 @@
+export interface Fare{ id:string; type:'general'|'estudiante'|'adulto_mayor'|'integrado'; price:number; currency?:string; lastUpdated:string; notes?:string; }

@@ -1,0 +1,1 @@
+export interface Schedule{ id:string; lineId:string; weekday:'L-V'|'S'|'D-F'; firstTime:string; lastTime:string; frequencyMin:number; }
